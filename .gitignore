@@ -1,0 +1,3 @@
+# Fitxers amb contrasenyes o claus: no s'han de pujar mai
+.env
+*.pem

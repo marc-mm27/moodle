@@ -1,0 +1,5 @@
+# Els scripts de Bash han de tenir finals de línia de Linux (LF),
+# encara que s'editin des de Windows
+*.sh text eol=lf
+*.conf text eol=lf
+.env.example text eol=lf

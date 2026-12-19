@@ -1,0 +1,44 @@
+// Regla 1: una línia amb el color d'accent a sota de la barra superior.
+.navbar.fixed-top {
+    border-bottom: 4px solid $centre-accent;
+}
+
+// Regla 2: els títols de pàgina i de secció amb el color del centre.
+.page-header-headings h1,
+.course-content .sectionname {
+    color: $primary;
+    font-weight: 700;
+}
+
+// Regla 3: botons principals més arrodonits i en negreta.
+.btn-primary {
+    border-radius: 2rem;
+    font-weight: 600;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+}
+
+// Regla 4: targetes dels cursos amb una vora superior i ombra en passar-hi per sobre.
+.dashboard-card,
+.course-card {
+    border-top: 4px solid $primary;
+    transition: box-shadow 0.2s ease;
+
+    &:hover {
+        box-shadow: 0 0.5rem 1rem rgba($primary, 0.25);
+    }
+}
+
+// Regla 5: el peu de pàgina propi (plantilla templates/theme_boost/footer.mustache).
+.peu-centre {
+    background-color: $primary;
+    border-top: 4px solid $centre-accent;
+    color: #fff;
+    padding: 1.5rem 1rem;
+    text-align: center;
+
+    a {
+        color: #fff;
+        text-decoration: underline;
+    }
+}
